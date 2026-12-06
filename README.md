@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Nasim 👩‍💻💖</h1>
 
 <p align="center">
-  <em>Senior Full‑Stack Developer (Java + React) & Data / Analytics Enthusiast</em>  
+  <em> software Developer (Java + React) & Data / Analytics Enthusiast</em>  
   <br/>
   Based in Stockholm, Sweden 🇸🇪
 </p>
